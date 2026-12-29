@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://cherylcann.netlify.app/"><strong>🌍 Visitar infografía antigua</strong></a>
   ·
-  <a href="https://cherylcann.fly.dev/">Ver mi portafolio actual</a>
+  <a href="https://yadihel.com/">Ver mi portafolio actual</a>
   ·
   <a href="https://github.com/cherylcann/infografia-v1">Código fuente</a>
 </p>
@@ -123,7 +123,7 @@ Puedes conocer mi trabajo más reciente aquí: **[cherylcann.fly.dev](https://ch
 Desarrollador interesado en programación, desarrollo de software y nuevas tecnologías.
 
 - **GitHub:** [@cherylcann](https://github.com/cherylcann)
-- **Portafolio actual:** [cherylcann.fly.dev](https://cherylcann.fly.dev/)
+- **Portafolio actual:** [https://yadihel.com/](https://yadihel.com/)
 - **Infografía antigua:** [cherylcann.netlify.app](https://cherylcann.netlify.app/)
 
 ---
